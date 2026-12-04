@@ -1,29 +1,29 @@
 {
-  "last_update": "2026-12-04T18:07:21.669264Z",
+  "last_update": "2026-12-04T19:07:22.753156Z",
   "station_name": "כוכב השחר",
   "solarPanel": 0,
   "cloud_cover": {
-    "pct": 80,
-    "time": "2026-12-04T20:00"
+    "pct": 81,
+    "time": "2026-12-04T21:00"
   },
   "temperature": {
-    "current": 10.8,
+    "current": 10.3,
     "max": 15.4,
     "max_time": "10:30",
     "min": 9.7,
     "min_time": "04:45"
   },
   "wind": {
-    "speed": 4.0,
-    "direction": "מערב",
+    "speed": 5.0,
+    "direction": "צ-מז",
     "max": 11.2,
     "max_time": "14:15"
   },
   "rain": {
-    "today": 6.8,
-    "lastHour": 2.4,
-    "week": 35.6,
-    "season": 73.4,
+    "today": 8.0,
+    "lastHour": 1.2,
+    "week": 36.8,
+    "season": 74.6,
     "daily_7d": [
       0,
       0.4,
@@ -31,7 +31,7 @@
       0,
       13.4,
       14.4,
-      6.8
+      8.0
     ],
     "daily_7d_dates": [
       "2026-11-28",
@@ -43,8 +43,8 @@
       "2026-12-04"
     ],
     "station_report": {
-      "today": 6.8,
-      "week": 35.6
+      "today": 8,
+      "week": 36.8
     }
   }
 }
