@@ -1,21 +1,21 @@
 {
-  "last_update": "2026-12-25T08:07:21.241158Z",
+  "last_update": "2026-12-25T09:07:23.587820Z",
   "station_name": "כוכב השחר",
-  "solarPanel": 10455,
+  "solarPanel": 10510,
   "cloud_cover": {
     "pct": 0,
-    "time": "2026-12-25T10:00"
+    "time": "2026-12-25T11:00"
   },
   "temperature": {
-    "current": 22.5,
+    "current": 23.5,
     "max": 25.2,
     "max_time": "13:30",
     "min": 16.3,
     "min_time": "04:00"
   },
   "wind": {
-    "speed": 1.8,
-    "direction": "מזרח",
+    "speed": 2.5,
+    "direction": "ד-מז",
     "max": 6.5,
     "max_time": "18:15"
   },
