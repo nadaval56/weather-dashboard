@@ -1,10 +1,10 @@
 {
-  "last_update": "2026-12-29T08:07:21.032174Z",
+  "last_update": "2026-12-29T09:07:21.595770Z",
   "station_name": "כוכב השחר",
   "solarPanel": 9533,
   "cloud_cover": {
-    "pct": 89,
-    "time": "2026-12-29T10:00"
+    "pct": 92,
+    "time": "2026-12-29T11:00"
   },
   "temperature": {
     "current": 10.6,
