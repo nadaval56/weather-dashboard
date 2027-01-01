@@ -1,15 +1,15 @@
 {
-  "last_update": "2027-01-01T12:07:18.798341Z",
+  "last_update": "2027-01-01T13:07:16.702656Z",
   "station_name": "כוכב השחר",
   "solarPanel": 10975,
   "cloud_cover": {
-    "pct": 70,
-    "time": "2027-01-01T14:00"
+    "pct": 62,
+    "time": "2027-01-01T15:00"
   },
   "temperature": {
     "current": 14.3,
-    "max": 15.1,
-    "max_time": "14:15",
+    "max": 14.7,
+    "max_time": "11:45",
     "min": 7.2,
     "min_time": "05:15"
   },
